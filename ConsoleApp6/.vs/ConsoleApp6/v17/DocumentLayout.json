@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\ConsoleApp6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3402DB12-9231-49C2-BC8F-FF62C4FC5ABB}|ConsoleApp6.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\consoleapp6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3402DB12-9231-49C2-BC8F-FF62C4FC5ABB}|ConsoleApp6.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3402DB12-9231-49C2-BC8F-FF62C4FC5ABB}|ConsoleApp6.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\consoleapp6\\file io.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3402DB12-9231-49C2-BC8F-FF62C4FC5ABB}|ConsoleApp6.csproj|solutionrelative:file io.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3402DB12-9231-49C2-BC8F-FF62C4FC5ABB}|ConsoleApp6.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\consoleapp6\\attributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3402DB12-9231-49C2-BC8F-FF62C4FC5ABB}|ConsoleApp6.csproj|solutionrelative:attributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3402DB12-9231-49C2-BC8F-FF62C4FC5ABB}|ConsoleApp6.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\consoleapp6\\multipl async task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3402DB12-9231-49C2-BC8F-FF62C4FC5ABB}|ConsoleApp6.csproj|solutionrelative:multipl async task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "attributes.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\ConsoleApp6\\attributes.cs",
+              "RelativeDocumentMoniker": "attributes.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\ConsoleApp6\\attributes.cs",
+              "RelativeToolTip": "attributes.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T01:50:10.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\ConsoleApp6\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\ConsoleApp6\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T01:15:59.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "file IO.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\ConsoleApp6\\file IO.cs",
+              "RelativeDocumentMoniker": "file IO.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\ConsoleApp6\\file IO.cs",
+              "RelativeToolTip": "file IO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T11:50:26.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "multipl async task.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\ConsoleApp6\\multipl async task.cs",
+              "RelativeDocumentMoniker": "multipl async task.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\ConsoleApp6\\multipl async task.cs",
+              "RelativeToolTip": "multipl async task.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T02:02:52.017Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

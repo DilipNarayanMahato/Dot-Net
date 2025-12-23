@@ -1,0 +1,21 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to State Management Lab</h1>
+
+    @if (!string.IsNullOrEmpty(Context.Session.GetString("Username")))
+    {
+        <div class="alert alert-success mt-3">
+            <h4>Session Demo</h4>
+            <p>Hello, <strong>@Context.Session.GetString("Username")</strong>! Your username is stored in session.</p>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-info mt-3">
+            <p>Please <a asp-action="Login">login</a> to see session demonstration.</p>
+        </div>
+    }
+</div>

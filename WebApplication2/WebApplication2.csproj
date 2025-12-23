@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Views\Home\Interest\**" />
+    <Content Remove="Views\Home\Interest\**" />
+    <EmbeddedResource Remove="Views\Home\Interest\**" />
+    <None Remove="Views\Home\Interest\**" />
+  </ItemGroup>
+
+</Project>

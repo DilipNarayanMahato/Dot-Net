@@ -1,0 +1,15 @@
+﻿@model IEnumerable<SecureApp.Models.Comment>
+
+<form method="post" asp-controller="Comments" asp-action="Create">
+    @Html.AntiForgeryToken()
+    <textarea name="text"></textarea>
+    <button type="submit">Post</button>
+</form>
+
+@foreach (var c in Model)
+{
+    <div>
+        <!-- ✅ Razor encodes automatically -->
+        @c.Text
+    </div>
+}

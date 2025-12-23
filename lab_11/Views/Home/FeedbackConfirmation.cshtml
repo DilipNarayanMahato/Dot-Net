@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Feedback Confirmation";
+}
+
+<div class="container mt-4">
+    <h2>Feedback Submitted</h2>
+
+    @if (TempData["FeedbackConfirmation"] != null)
+    {
+        <div class="alert alert-success">
+            <h4>@TempData["FeedbackConfirmation"]</h4>
+            <p>This message is displayed using TempData and will only show once.</p>
+        </div>
+    }
+
+    <a asp-action="Index" class="btn btn-secondary">Back to Home</a>
+</div>

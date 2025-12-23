@@ -1,0 +1,97 @@
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\bin\Debug\net9.0\appsettings.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\bin\Debug\net9.0\Razor syntax.staticwebassets.runtime.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\bin\Debug\net9.0\Razor syntax.staticwebassets.endpoints.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\bin\Debug\net9.0\Razor syntax.exe
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\bin\Debug\net9.0\Razor syntax.deps.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\bin\Debug\net9.0\Razor syntax.runtimeconfig.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\bin\Debug\net9.0\Razor syntax.dll
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\bin\Debug\net9.0\Razor syntax.pdb
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\Razor syntax.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\Razor syntax.AssemblyInfoInputs.cache
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\Razor syntax.AssemblyInfo.cs
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\Razor syntax.csproj.CoreCompileInputs.cache
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\Razor syntax.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\Razor syntax.RazorAssemblyInfo.cache
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\Razor syntax.RazorAssemblyInfo.cs
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\scopedcss\bundle\Razor syntax.styles.css
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\scopedcss\projectbundle\Razor syntax.bundle.scp.css
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\3cjttzi5e0-b9sayid5wm.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\ye4zf7indx-61n19gt1b8.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\2vjdffqc3n-xtxxf3hu2r.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\7y1bxxsgqx-bqjiyaj88i.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\ydg10h2z7k-c2jlpeoesf.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\fefr4i1rb4-erw9l3u2r3.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\o6p2cjo8r6-aexeepp0ev.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\767e4o3gfs-d7shbmvgxk.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\l3qlee031c-ausgxo2sd3.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\b8r6sopzsb-k8d9w2qqmf.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\4nzzqg8563-cosvhxvwiu.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\gjjfaoss1k-ub07r2b239.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\mrzgz5lh5l-fvhpjtyr6v.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\6epjaighzs-b7pk76d08c.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\94lrv9i4p1-fsbi9cje9m.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\xc8z4m8ctm-rzd6atqjts.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\idvq6cy2vz-ee0r1s7dh0.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\m0u9jmlqx5-dxx9fxp4il.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\tk9j4ebcro-jd9uben2k1.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\ssu5oqf6n4-khv3u5hwcm.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\sjjaponf7s-r4e9w2rdcm.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\oh3fu57ees-lcd1t2u6c8.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\jlqewf65ca-c2oey78nd0.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\tuqikxbdiu-tdbxkamptv.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\jbp1qoiruw-j5mq2jizvt.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\al2aq0p5cb-06098lyss8.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\izpkdl2ge3-nvvlpmu67g.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\v8wvhqcxjw-s35ty4nyc5.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\51dxttk0mv-pj5nd1wqec.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\f8ol0wp55n-46ein0sx1k.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\iyhtg6jgnw-v0zj4ognzu.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\3mgaplgb42-37tfw0ft22.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\tzy4rfs2bs-hrwsygsryq.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\h8jl98jwjl-pk9g2wxc8p.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\2xgym2gzym-ft3s53vfgj.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\xxm5z08nwe-6cfz1n2cew.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\4rdqm3apf4-6pdc2jztkx.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\yffz7t5zzb-493y06b0oq.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\9zlwzi98mm-iovd86k7lj.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\b2611x8vhp-vr1egmr9el.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\psbtpzb25c-kbrnm935zg.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\y2bn1vzl99-jj8uyg4cgr.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\yepzn9l2td-y7v9cxd14o.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\wxrx22z6ds-notf2xhcfb.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\wgxxbh1nxy-h1s4sie4z3.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\bvw38sjsm6-63fj8s7r0e.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\lhgfud65ff-0j3bgjxly4.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\6l5uhih225-47otxtyo56.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\85pvcmangd-4v8eqarkd7.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\axft22otad-356vix0kms.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\59mahimrve-83jwlth58m.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\a66lg2b61h-mrlpezrjn3.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\uxxytpmxfn-lzl9nlhx6b.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\554tlk45f7-ag7o75518u.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\84nrshe5wb-x0q3zqp4vz.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\so2gtw1viw-0i3buxo5is.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\u1v7ztpupl-o1o13a6vjx.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\sqls4aowq9-ttgo8qnofa.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\56nl63fuvi-2z0ns9nrw6.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\22pmxqcic7-muycvpuwrr.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\s8eij4ifjs-87fc7y1x7t.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\9akxmo3wgv-mlv21k5csn.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\0fl2jq2l1l-yy3c7vu61m.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\compressed\3d3ay5s074-yy3c7vu61m.gz
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\Razor syntax.dll
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\refint\Razor syntax.dll
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\Razor syntax.pdb
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\Razor syntax.genruntimeconfig.cache
+C:\Users\binod\OneDrive\Documents\6th sem\dot net\Razor syntax\obj\Debug\net9.0\ref\Razor syntax.dll

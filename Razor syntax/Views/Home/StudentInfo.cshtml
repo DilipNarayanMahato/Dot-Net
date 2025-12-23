@@ -1,0 +1,28 @@
+﻿@model IEnumerable<Razor_syntax.Models.Student>
+
+<h2>Student Information</h2>
+
+<table class="table table-bordered table-striped">
+    <thead class="thead-dark">
+        <tr>
+            <th>Name</th>
+            <th>Roll Number</th>
+            <th>Marks</th>
+            <th>Result</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.Name</td>
+                <td>@student.Roll</td>
+                <td>@student.Marks</td>
+                <td class="@(student.Marks >= 50 ? "text-success" : "text-danger")">
+                    @(student.Marks >= 50 ? "Passed" : "Failed")
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+

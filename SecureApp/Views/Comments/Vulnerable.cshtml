@@ -1,0 +1,14 @@
+﻿@model IEnumerable<SecureApp.Models.Comment>
+
+<form method="post" asp-controller="Comments" asp-action="Create">
+    <textarea name="text"></textarea>
+    <button type="submit">Post</button>
+</form>
+
+@foreach (var c in Model)
+{
+    <div>
+        <!-- ❌ Vulnerable: executes scripts -->
+        @Html.Raw(c.Text)
+    </div>
+}

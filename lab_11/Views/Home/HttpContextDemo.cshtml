@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "HttpContext Demo";
+}
+
+<h2>HttpContext Information</h2>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">Request Details</h5>
+        <p><strong>HTTP Method:</strong> @ViewBag.ContextInfo.Method</p>
+        <p><strong>Path:</strong> @ViewBag.ContextInfo.Path</p>
+        <p><strong>Query String:</strong> @ViewBag.ContextInfo.QueryString</p>
+
+        <h5 class="mt-3">Cookies:</h5>
+        @if (ViewBag.ContextInfo.Cookies.Count > 0)
+        {
+            <ul>
+                @foreach (var cookie in ViewBag.ContextInfo.Cookies)
+                {
+                    <li><strong>@cookie.Key:</strong> @cookie.Value</li>
+                }
+            </ul>
+        }
+        else
+        {
+            <p>No cookies found.</p>
+        }
+    </div>
+</div>

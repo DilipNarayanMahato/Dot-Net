@@ -1,0 +1,11 @@
+﻿<h2>Comments</h2>
+<form asp-action="Create" method="post">
+    @Html.AntiForgeryToken()
+    <textarea name="text"></textarea>
+    <button type="submit">Post</button>
+</form>
+
+@foreach(var c in Model)
+{
+    <div>@c.Text</div> <!-- Razor encoding prevents XSS -->
+}

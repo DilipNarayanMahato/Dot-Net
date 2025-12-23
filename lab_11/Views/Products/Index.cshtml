@@ -1,0 +1,44 @@
+﻿@model List<lab_11.Models.Product>
+
+@{
+    ViewData["Title"] = "Products";
+}
+
+<h2>Product List</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var product in Model)
+        {
+            <tr>
+                <td>@product.Id</td>
+                <td>@product.Name</td>
+                <td>@product.Price.ToString("C")</td>
+                <td>
+                    <!-- Query String Approach -->
+                    <a asp-action="Details"
+                       asp-route-id="@product.Id"
+                       asp-route-name="@product.Name"
+                       asp-route-price="@product.Price"
+                       class="btn btn-info btn-sm">View (Query String)</a>
+
+                    <!-- Hidden Field Approach -->
+                    <form asp-action="DetailsWithHidden" method="post" style="display:inline;">
+                        <input type="hidden" name="Id" value="@product.Id" />
+                        <input type="hidden" name="Name" value="@product.Name" />
+                        <input type="hidden" name="Price" value="@product.Price" />
+                        <button type="submit" class="btn btn-warning btn-sm">View (Hidden Fields)</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

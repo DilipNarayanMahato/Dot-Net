@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\razor syntax\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\razor syntax\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\razor syntax\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\razor syntax\\views\\home\\studentinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|solutionrelative:views\\home\\studentinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\razor syntax\\services\\imathservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|solutionrelative:services\\imathservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\razor syntax\\services\\mathservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|solutionrelative:services\\mathservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\razor syntax\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\razor syntax\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\razor syntax\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BB2B23A-64F1-4148-BFE2-BB55DE843D39}|Razor syntax.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T00:51:20.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T02:08:51.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T01:32:45.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T01:28:27.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MathService.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Services\\MathService.cs",
+              "RelativeDocumentMoniker": "Services\\MathService.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Services\\MathService.cs",
+              "RelativeToolTip": "Services\\MathService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T01:24:31.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IMathService.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Services\\IMathService.cs",
+              "RelativeDocumentMoniker": "Services\\IMathService.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Services\\IMathService.cs",
+              "RelativeToolTip": "Services\\IMathService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T01:23:39.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentInfo.cshtml",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Views\\Home\\StudentInfo.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\StudentInfo.cshtml",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Views\\Home\\StudentInfo.cshtml",
+              "RelativeToolTip": "Views\\Home\\StudentInfo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T01:17:38.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T01:16:07.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\Razor syntax\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T01:14:42.371Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

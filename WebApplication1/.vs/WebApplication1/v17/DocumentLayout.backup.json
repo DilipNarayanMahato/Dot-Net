@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|c:\\users\\binod\\onedrive\\documents\\6th sem\\dot net\\webapplication1\\webform4.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:webform4.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\webform4.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:webform4.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\sessionpage1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:sessionpage1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\formvalidation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:formvalidation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\formvalidation.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:formvalidation.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\webform5.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:webform5.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\webform2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:webform2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\sessionpage2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:sessionpage2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\webform3.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:webform3.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\sessionpage2.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:sessionpage2.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\sessionpage1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1CCCD31-14FE-407E-80F8-D36FCAAE1A79}|WebApplication1.csproj|solutionrelative:sessionpage1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebForm4.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm4.aspx.cs",
+              "RelativeDocumentMoniker": "WebForm4.aspx.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm4.aspx.cs",
+              "RelativeToolTip": "WebForm4.aspx.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T00:43:32.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "WebForm1.aspx",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm1.aspx",
+              "RelativeToolTip": "WebForm1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-28T15:07:49.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormValidation.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\FormValidation.aspx.cs",
+              "RelativeDocumentMoniker": "FormValidation.aspx.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\FormValidation.aspx.cs",
+              "RelativeToolTip": "FormValidation.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T04:02:17.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SessionPage2.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\SessionPage2.aspx.cs",
+              "RelativeDocumentMoniker": "SessionPage2.aspx.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\SessionPage2.aspx.cs",
+              "RelativeToolTip": "SessionPage2.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T04:00:12.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SessionPage2.aspx",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\SessionPage2.aspx",
+              "RelativeDocumentMoniker": "SessionPage2.aspx",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\SessionPage2.aspx",
+              "RelativeToolTip": "SessionPage2.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-23T02:28:07.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormValidation.aspx",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\FormValidation.aspx",
+              "RelativeDocumentMoniker": "FormValidation.aspx",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\FormValidation.aspx",
+              "RelativeToolTip": "FormValidation.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-23T04:02:03.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WebForm5.aspx",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm5.aspx",
+              "RelativeDocumentMoniker": "WebForm5.aspx",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm5.aspx",
+              "RelativeToolTip": "WebForm5.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-23T11:24:22.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebForm4.aspx",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm4.aspx",
+              "RelativeDocumentMoniker": "WebForm4.aspx",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm4.aspx",
+              "RelativeToolTip": "WebForm4.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-28T15:11:16.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "sessionpage1.aspx",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\sessionpage1.aspx",
+              "RelativeDocumentMoniker": "sessionpage1.aspx",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\sessionpage1.aspx",
+              "RelativeToolTip": "sessionpage1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-23T03:48:42.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WebForm2.aspx",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm2.aspx",
+              "RelativeDocumentMoniker": "WebForm2.aspx",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm2.aspx",
+              "RelativeToolTip": "WebForm2.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-23T11:20:19.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WebForm3.aspx",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm3.aspx",
+              "RelativeDocumentMoniker": "WebForm3.aspx",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\WebForm3.aspx",
+              "RelativeToolTip": "WebForm3.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-23T11:22:00.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "sessionpage1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\sessionpage1.aspx.cs",
+              "RelativeDocumentMoniker": "sessionpage1.aspx.cs",
+              "ToolTip": "C:\\Users\\binod\\OneDrive\\Documents\\6th sem\\dot net\\WebApplication1\\sessionpage1.aspx.cs",
+              "RelativeToolTip": "sessionpage1.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T03:49:54.613Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
